@@ -1,0 +1,34 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*_test
+
+# Output of 'go build'
+*.o
+*.a
+
+# Dependencies
+vendor/
+
+# Go module cache
+.cache/
+go.sum
+
+# Generated files
+# Add any generated files here that are not meant to be committed
+
+# IDE-specific files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Environment variables
+.env
+*.sh
